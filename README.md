@@ -23,3 +23,5 @@ The website repository `danilivanienko09-crypto/Katya` now sends a visit event t
 The notification contains the page path, referrer (if present), and Moscow time. The implementation does not intentionally send visitor IP addresses, exact location, or device fingerprints.
 
 Allowed website origin: `https://danilivanienko09-crypto.github.io`.
+
+A new commit triggers the Cloudflare Workers build and deployment from the `main` branch.
